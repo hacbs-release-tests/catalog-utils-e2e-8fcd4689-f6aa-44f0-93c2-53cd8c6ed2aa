@@ -38,7 +38,7 @@ spec:
       runAsUser: 1001
   steps:
     - name: cleanup-internal-requests
-      image: quay.io/konflux-ci/release-service-utils@sha256:8ac7a9b0bb623775eca570edef8a0fc34f693f50a7e0a50547a4e496875d68b9
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:7e06bc4de225192da9aff84d681a1d1878870253ced70387315b2e9c878fa00e
       computeResources:
         limits:
           memory: 192Mi
